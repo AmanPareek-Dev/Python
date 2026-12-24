@@ -35,3 +35,35 @@ print(studentID)
 print(studentID[2][2.2])
 print(studentID.get(2))  
 
+# Deletinng of the dictionary
+ #del dictionary_name[key] OR dictionary_namr.pop(key)
+
+#studentID.pop(3)
+#print(studentID)
+
+ #To delete last one item we use pop iteam
+#studentID.popitem()  
+#print(studentID)
+
+ # To clear all the iteam
+#studentID.clear() 
+
+#To print keys,values and items
+print(studentID.keys())
+print(studentID.values())
+print(studentID.items()) # It will give key and value pair
+
+#Loop in the dictionary
+for i in studentID:
+    print(i) #It will only the give the keys
+
+for i in studentID.items():
+    print(i) #It will give key and value pair
+
+for i in studentID:
+    print(studentID[i])# IT will give the values in the dictionary
+
+# TO calculate length and copy a dictionary into another dictionary
+print(len(studentID))    
+studentID2 =studentID.copy()
+print(studentID2)
