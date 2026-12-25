@@ -7,3 +7,4 @@ name = {
 # Accessing of nested dictionary 
  # dictionary_name[key][subkey]
 print(name["jagdish"]["course"]) 
+
