@@ -2,12 +2,12 @@
 import os #direct access to operting system (we can access files,terminal..etc)
 name = input("enter the name of the person")
 bid = int(input("enter the amount of the bid"))
-Bidders = input("if there are any other bidders say Yes/NO")
+Bidders = input("if there are any other bidders say Yes/NO").lower()
 
 def info():
     name = input("enter the name of the person")
     bid = int(input("enter the amount of the bid"))
-    Bidders = input("if there are any other bidders say Yes/NO")
+    Bidders = input("if there are any other bidders say Yes/NO").lower()
     newEntry = {
         "name":name,
         "bid":bid,
