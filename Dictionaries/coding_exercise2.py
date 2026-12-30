@@ -25,11 +25,3 @@ studentData = [
     
 ]
 print(studentData)
-# def addNewStudent(name,age,rollNo,course):
-#     newEntry = {
-#         "name":name,
-#         "age":age,
-#         "rollNo":rollNo,
-#         "course":course
-#     }
-#     print(newEntry)
