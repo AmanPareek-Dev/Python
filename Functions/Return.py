@@ -19,4 +19,14 @@ def title(fname,lname):
     print(f"{Fname} {Lname}")
 title("aman","pareek")
 
-     
+# Multiple return statement in above code
+def title_multiple(F_name,L_name):
+    if F_name == "" and L_name == "":
+        return "You have not given names"
+    else:
+        formatedFrontName = F_name.title()
+        formatedBackName = L_name.title()
+        return formatedFrontName,formatedBackName
+print(title_multiple("",""))  
+print(title_multiple("aman","pareek"))  
+
