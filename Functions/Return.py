@@ -26,7 +26,7 @@ def title_multiple(F_name,L_name):
     else:
         formatedFrontName = F_name.title()
         formatedBackName = L_name.title()
-        return formatedFrontName,formatedBackName
+        return formatedFrontName,formatedBackName # when there are more values for a single return statement it will print in Tuple
 print(title_multiple("",""))  
 print(title_multiple("aman","pareek"))  
 
