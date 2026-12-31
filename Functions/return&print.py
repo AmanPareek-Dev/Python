@@ -14,5 +14,4 @@ def func3(x):
 
 
 print(func2(2,3))
-print(func3(func2(2,3)))
-
+print(func3(func2(2,3))) # Passing return values as an argument for another function
