@@ -6,8 +6,9 @@ def display():
     def show():
         print(a)
     show() # we can not call this outside of this display
-display()        
+display()  
+
 a,b = 5,6
 if a<b:
     c = a+b
-print(c)    
+print(c) # thier is no block scope in python   
